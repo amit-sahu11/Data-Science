@@ -14,6 +14,7 @@ class Student:
 
 s1 = Student("amit",20)
 s1.welcome()
+
 print(s1.college_name)
 print(Student.college_name)
 print(s1.get_marks())
