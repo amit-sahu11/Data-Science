@@ -8,6 +8,7 @@ info = {
     "is_adult" : True
 }
 
+
 print(info)
 print(info["age"])
 
